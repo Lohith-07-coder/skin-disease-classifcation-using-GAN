@@ -1,0 +1,78 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+.venv/
+pyvenv.cfg
+
+# =========================
+# Jupyter Notebooks
+# =========================
+# .ipynb_checkpoints/
+# *.ipynb
+
+# (optional) keep specific notebooks
+# !notebooks/important_notebook.ipynb
+
+# =========================
+# PyTorch Models & Weights
+# =========================
+# *.pth
+# *.pt
+# saved_models/
+
+# =========================
+# Data Files
+# =========================
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.json
+*.h5
+*.zip
+
+# =========================
+# Logs & Outputs
+# =========================
+logs/
+*.log
+outputs/
+results/
+
+# =========================
+# OS / Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Temporary / Cache
+# =========================
+*.tmp
+*.temp
+.cache/
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.swp
